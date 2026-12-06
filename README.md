@@ -2,6 +2,8 @@
 
 A tiny preact based website, which gives you a random [Wordle](https://www.nytimes.com/games/wordle/index.html) starting word every day!
 
+[Click here to try it out!](https://w.stray.codes/)
+
 ## Getting Started
 
 -   `npm run dev` - Starts a dev server at http://localhost:5173/
