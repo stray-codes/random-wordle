@@ -1,7 +1,4 @@
-# `create-preact`
-
-
-<h3 align="center">Random wordle</h3>
+# Random Wordle
 
 A tiny preact based website, which gives you a random [Wordle](https://www.nytimes.com/games/wordle/index.html) starting word every day!
 
