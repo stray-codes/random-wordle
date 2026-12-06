@@ -1,10 +1,9 @@
 # `create-preact`
 
-<h2 align="center">
-  <img height="256" width="256" src="./src/assets/preact.svg">
-</h2>
 
-<h3 align="center">Get started using Preact and Vite!</h3>
+<h3 align="center">Random wordle</h3>
+
+A tiny preact based website, which gives you a random [Wordle](https://www.nytimes.com/games/wordle/index.html) starting word every day!
 
 ## Getting Started
 
